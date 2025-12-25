@@ -1,0 +1,17 @@
+[
+  {
+    "fileName": "p1a.jpeg",
+    "relativePath": "/my-images/p1a.jpeg",
+    "extension": ".jpeg"
+  },
+  {
+    "fileName": "p1b.jpeg",
+    "relativePath": "/my-images/p1b.jpeg",
+    "extension": ".jpeg"
+  },
+  {
+    "fileName": "p2a.jpeg",
+    "relativePath": "/my-images/p2a.jpeg",
+    "extension": ".jpeg"
+  }
+]

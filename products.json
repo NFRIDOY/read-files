@@ -1,0 +1,18 @@
+{
+  "p1": {
+    "images": [
+      "my-images/p1a.jpeg",
+      "my-images/p1b.jpeg"
+    ],
+    "filename": "p1a.jpeg",
+    "productType": "Other"
+  },
+  "p2": {
+    "images": [
+      "my-images/p2a_pp.jpeg",
+      "my-images/p2b.jpeg"
+    ],
+    "filename": "p2a_pp.jpeg",
+    "productType": "Popular products"
+  }
+}
