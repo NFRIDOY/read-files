@@ -58,7 +58,7 @@ const getGroupedImages = (dir) => {
 const groupedData = getGroupedImages(directoryPath);
 
 fs.writeFileSync(outputFileName, JSON.stringify(groupedData, null, 2));
-console.log(`JSON updated! "p1" will now show "Best Selling" if any image has _bs.`);
+console.log(`JSON updated!`);
 
 // const fs = require('fs');
 // const path = require('path');

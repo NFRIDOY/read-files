@@ -14,5 +14,13 @@
     ],
     "filename": "p2a_pp.jpeg",
     "productType": "Popular products"
+  },
+  "p3": {
+    "images": [
+      "my-images/p3a_pp.jpeg",
+      "my-images/p3b.jpeg"
+    ],
+    "filename": "p3a_pp.jpeg",
+    "productType": "Popular products"
   }
 }
